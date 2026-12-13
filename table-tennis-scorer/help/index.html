@@ -25,15 +25,88 @@
 <main id="main">
   <div class="wrap">
     <h1>Table Tennis Scorer user guide</h1>
-    <p class="lead">A full user guide is coming soon. Here are the basics.</p>
+    <p class="lead">How to score a match, run a team fixture and check the results.</p>
+
+    <nav aria-label="On this page">
+      <ul>
+        <li><a href="#match">Score an individual match</a></li>
+        <li><a href="#controls">Scoreboard controls</a></li>
+        <li><a href="#fixtures">Team fixtures</a></li>
+        <li><a href="#handicap">Handicap fixtures</a></li>
+        <li><a href="#ten-all">Winning a game at 10&ndash;10</a></li>
+        <li><a href="#corrections">Corrections</a></li>
+        <li><a href="#scorecards">Scorecards and history</a></li>
+      </ul>
+    </nav>
+
+    <h2 id="match">Score an individual match</h2>
+    <ol>
+      <li>Tap <strong>New</strong>, keep <strong>Individual match</strong> selected and tap <strong>Start</strong>.
+        Player names, singles or doubles and the match length are optional.</li>
+      <li>Tap a player&rsquo;s half of the screen to give them the point.</li>
+      <li>The app tracks service, games and change of ends under the official rules
+        (first to 11, 2 clear at 10&ndash;10).</li>
+    </ol>
+
+    <h2 id="controls">Scoreboard controls</h2>
     <ul>
-      <li><strong>Score a point:</strong> tap a player&rsquo;s half of the screen.</li>
-      <li><strong>Remove a point:</strong> use <strong>&minus;1</strong> on that player&rsquo;s side.</li>
-      <li><strong>Undo:</strong> reverses the last action.</li>
+      <li><strong>&minus;1:</strong> removes a point from that side.</li>
+      <li><strong>Undo:</strong> reverses the last action, including entered scores and corrections.</li>
       <li><strong>Swap ends:</strong> switches the sides shown on screen to match the table.</li>
-      <li><strong>Server correction:</strong> change who is serving if it doesn&rsquo;t match the table.</li>
-      <li><strong>History:</strong> view past matches and fixtures, delete fixtures or clear history.</li>
+      <li><strong>Server:</strong> corrects who is serving if it doesn&rsquo;t match the table.</li>
+      <li><strong>More:</strong> fixture actions, scorecard, history and settings.</li>
     </ul>
+
+    <h2 id="fixtures">Team fixtures</h2>
+    <p>Choose <strong>Standard fixture</strong> or <strong>Handicap fixture</strong> when you tap <strong>New</strong>.</p>
+    <ol>
+      <li>Enter the two team names and up to 4 players per team.</li>
+      <li>Choose the players for the first match, then tap <strong>Start</strong>.</li>
+      <li>When a match ends, tap <strong>Next match</strong>. The app suggests the players when the choice is obvious.</li>
+      <li>When the fixture is over, tap <strong>End fixture</strong>. Undo reopens it.</li>
+    </ol>
+    <p>A <strong>standard fixture</strong> is decided by games won across all matches. For example,
+      matches won 3&ndash;0, 3&ndash;1 and lost 2&ndash;3 give a fixture score of 8&ndash;4.
+      Matches won are shown alongside.</p>
+    <p>To fix a misspelled name or add a player, use <strong>More &rsaquo; Edit team and players</strong>.
+      Name changes never change any scores.</p>
+
+    <h2 id="handicap">Handicap fixtures</h2>
+    <ul>
+      <li>Each player has a handicap from &minus;10 to +10, set with the &minus; and + buttons.</li>
+      <li>A player&rsquo;s handicap is added to their team&rsquo;s total once per fixture, as a head start,
+        the first time they play.</li>
+      <li>The fixture total is the head start plus every point scored. Games won are shown too.</li>
+      <li>Every game is played, so a match can be drawn 2&ndash;2.</li>
+      <li><strong>Suggest Handicap Cup order</strong> (3 players per team) suggests the players for each of the 9 matches in the Handicap Cup order.</li>
+      <li>If a game was scored on paper, use <strong>More &rsaquo; Enter game score</strong>.</li>
+    </ul>
+
+    <h2 id="ten-all">Winning a game at 10&ndash;10</h2>
+    <p>The last setting on the fixture setup page decides what happens at 10&ndash;10:</p>
+    <ul>
+      <li><strong>2 clear (12&ndash;10)</strong>, the default: play continues until one side leads by 2.</li>
+      <li><strong>Next point (11&ndash;10)</strong>: the next point wins the game. Common in handicap cup fixtures.</li>
+    </ul>
+
+    <h2 id="corrections">Corrections</h2>
+    <ul>
+      <li>Changing a handicap in <strong>Edit team and players</strong> applies from the player&rsquo;s next fixture.
+        Scores already recorded are never recalculated.</li>
+      <li>If a handicap was entered wrongly for the fixture in progress, use <strong>Correct for this fixture</strong>.
+        The app asks you to confirm, the scorecard shows the correction, and Undo reverses it.</li>
+    </ul>
+
+    <h2 id="scorecards">Scorecards and history</h2>
+    <ul>
+      <li><strong>More &rsaquo; Scorecard</strong> shows the fixture result, the players and their handicaps,
+        and every match. Tap a match to see its game scores.</li>
+      <li><strong>History</strong> lists the current session first, then earlier matches and fixtures.
+        Tap one to open its scorecard.</li>
+      <li>Delete a single entry with its delete button, or remove everything with <strong>Clear history</strong>.
+        Both ask you to confirm.</li>
+    </ul>
+
     <p>Need more help? See <a href="/table-tennis-scorer/support/">Table Tennis Scorer support</a>.</p>
   </div>
 </main>
